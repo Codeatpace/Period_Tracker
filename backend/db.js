@@ -7,7 +7,7 @@ const db = new Pool({
   database: process.env.DB_NAME     || 'railway',
   // user:     process.env.DB_USER     || 'postgres',
   user:     process.env.DB_USER     || 'postgres',
-  password: process.env.DB_PASSWORD || 'GwZryKOPrAuDfyXdKplzbeLndkcaDoKs',
+  password: process.env.DB_PASSWORD,
 });
 
 module.exports = db;
